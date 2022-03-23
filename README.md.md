@@ -1,5 +1,4 @@
-
-![image](https://user-images.githubusercontent.com/27998490/159651026-56f8f2cf-4626-4cdc-b31c-bd0f3179bde0.png)
+![screenshot](https://user-images.githubusercontent.com/27998490/159651459-9b9225b0-e08e-4dde-ac8f-265a19e0a320.jpg)
 
 ## 使用步骤
 
