@@ -6,6 +6,7 @@
 1. [实名认证](https://console.volcengine.com/user/authentication)  [**【文档】**](https://www.volcengine.com/docs/6261/64935)    
 1. [开通机器翻译服务](https://console.volcengine.com/translate)  
 1. [新建密钥](https://console.volcengine.com/iam/keymanage/)  [**【文档】**](https://www.volcengine.com/docs/6396/69382)    
+1. [下载安装启用插件](https://github.com/maybeLab/bob-plugin-volc/releases)
 1. 将密钥填入 Bob 插件中  
 
 
